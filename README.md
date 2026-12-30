@@ -1,54 +1,43 @@
-### 👋 Hello, I'm Anas.
+# Hi, I'm Anas Gamal 👋
 
-I am a results-oriented **Full-Stack Developer** with a primary specialization in **Backend Development**.
+**Backend & Full-Stack Developer** · Computer Science student at Cairo University (class of 2027) · Cairo, Egypt
 
-As a Computer Science student at Cairo University, I have a strong foundation in building efficient, scalable, and reliable applications. I am passionate about turning complex problems into clean, functional code.
+I turn everyday business problems into apps that are fast, cheap to run, and keep working when the internet doesn't.
 
-**I am currently available for freelance projects.**
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-ff8a4c?style=for-the-badge)](https://anas-2004-cu.github.io/Portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ans2004-0A66C2?style=for-the-badge)](https://linkedin.com/in/ans2004)
+[![Email](https://img.shields.io/badge/Email-contact-555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anslahga2@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ans2004123)
 
----
+> 🟢 Open to internships, jobs and freelance work.
 
-### 🛠️ What I Can Do For You (Services)
+## 🚀 Featured projects
 
-* **Backend Development:** Building secure and scalable RESTful APIs using **Node.js**.
-* **Full-Stack Mobile Development:** Creating cross-platform mobile apps from scratch using **React Native (Expo)**.
-* **Database Integration:** Connecting your application to databases like **Firebase/Firestore**.
-* **Problem Solving:** Analyzing your needs and developing custom software solutions.
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[OneStock](https://github.com/ANAS-2004-Cu/OneStock)** · [live](https://onestock-store--anous.expo.app) | Shop app and website with an admin panel, coupons, Arabic and English. Runs on free plans. | Expo, React Native, Firebase, Cloudflare Workers |
+| **[AirBridge](https://github.com/ANAS-2004-Cu/ANOUS-SPACE)** · [try it](https://anous-space.vercel.app/airbridge) | Move files between devices with a short code, link or QR. Optional end-to-end encryption. | TypeScript, React, Vercel Functions, Redis |
+| **[PlusAxis](https://github.com/ANAS-2004-Cu/plusaxis-core)** *(in development)* | Local-first core for shops and tutoring centres, with an append-only ledger. | TypeScript, Node.js, SQLite |
+| **[WAMEED Vision](https://github.com/ANAS-2004-Cu/WAMEED-Vision)** *(in development)* | Offline Android assistant for blind and low-vision users. | Kotlin, on-device AI |
+| **[Azkari](https://github.com/ANAS-2004-Cu/Azkari)** | Arabic adhkar app, built with other contributors. | React Native |
 
----
+## 🛠️ What I can do for you
 
-### 💻 My Tech Stack
+- **Backend development:** REST APIs with Node.js and Express, serverless functions
+- **Mobile and web apps:** one React Native (Expo) codebase for Android, iOS and web
+- **Data:** SQLite, Firestore, Redis, Oracle
+- **Custom software:** from understanding the problem to a deployed product
 
-#### 🚀 Backend & Full-Stack:
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,firebase,js,ts,react,expo,html,css" />
-</p>
+## 💻 Tech stack
 
-#### 📚 Core Programming Languages:
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,cplusplus,python,lua" />
-</p>
+**Backend and full-stack**
 
----
+![Backend and full-stack](https://skillicons.dev/icons?i=nodejs,express,ts,js,react,firebase,workers,vercel,redis,sqlite)
 
-### 🌟 My Portfolio (Selected Projects)
+**Languages and tools**
 
-Here are a few examples of my work:
+![Languages and tools](https://skillicons.dev/icons?i=kotlin,java,python,cpp,lua,androidstudio,html,css,git,github)
 
-1.  **[my-node](https://github.com/ANAS-2004-Cu/my-node)** (Backend)
-    * A **Node.js** backend server that uses the Firebase Admin SDK to manage data and handle business logic.
-2.  **[SUPER-MALL](https://github.com/ANAS-2004-Cu/SUPER-MALL)** (Full-Stack Mobile App)
-    * A functional e-commerce mobile application built with React Native (Expo) and TypeScript.
-3.  **[Azkari](https://github.com/ANAS-2004-Cu/Azkari)** (Mobile App)
-    * An Islamic 'Azkari' (remembrances) application built with React Native as a personal passion project.
-4.  **[To-Do-Quiz](https://github.com/ANAS-2004-Cu/To-Do-Quiz)** (Mobile App)
-    * A mobile app that combines a To-Do list with a quiz system, built entirely in TypeScript and React Native.
+## 📫 Let's work together
 
----
-
-### 📫 Let's Work Together!
-
-I am open to new freelance opportunities and collaborations.
-
--   📧 **Email:** [anslahga2@gmail.com](mailto:anslahga2@gmail.com)
--   💬 **Telegram:** [t.me/ans2004123](https://t.me/ans2004123)
+Have something that needs building? Email me at **[anslahga2@gmail.com](mailto:anslahga2@gmail.com)** or message me on **[Telegram](https://t.me/ans2004123)**.
